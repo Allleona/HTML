@@ -1,0 +1,67 @@
+/*общий шрифт*/
+@import url(https://fonts.google.com/share?selection.family=Open+Sans:ital,wght@0,300..800;1,300..800);
+
+/* по тегу */
+h1 {
+  color: blueviolet;
+  font-size: 88px;
+}
+h2 {
+  color: blueviolet;
+  font-size: 72px;
+}
+h3 {
+  color: rgb(61, 43, 226);
+  font-size: 24px;
+  height: 32;
+  font-weight: 500px
+}
+
+/* по классу, например, <h2 CLASS="title"> Текст</h> */
+.title {
+  color: orangered;
+}
+.header {
+  background-color: blanchedalmond;
+}
+.footer {
+  background-color: black;
+}
+.text {
+  font-size: 24px;
+  line-height: 32px;
+}
+.textfoot {
+  color: white;
+  font-size: 24px;
+  line-height: 32px;
+}
+.textcont {
+    font-size: 22px;
+    padding-top: 15px;
+    padding-bottom: 30px;
+    padding-right: 160px;
+}
+.section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+.cards {
+  padding 32px;
+  width 600px;
+
+}
+.textcard {
+  font-size 24;
+  height: 32;
+}
+.pic1 {
+  width: 500px;
+  height: 500px;
+  border-radius: 12px;
+}
+
+/* по id <p id="idd" > Текст</p> */
+#idd {
+  color: orangered;
+}
