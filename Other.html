@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="usf-8" />
+    <title>Первая страница</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-block">
+        <p class="Bruno"><b>Бруноям</b></p>
+      </div>
+
+      <div class="header-block">
+        <li>
+          <a href="index.html"><span class="span-h">Главная страница</span></a>
+        </li>
+      </div>
+
+      <div class="header-block">
+        <li>
+          <a href="Medium.html"><span class="span-h">Каталог курсов</span></a>
+        </li>
+      </div>
+
+      <div class="header-block">
+        <li>
+          <a href="Сontacts.html"><span class="span-h">Контакты</span></a>
+        </li>
+      </div>
+    </header>
+
+    <main class="main">
+      <h4>Немного о Вас</h4>
+      <form action="#" class="form">
+        <!--имя-->
+        <label for="inpt">Введите свое имя</label>
+        <input type="text" class="input" id="inpt" placeholder="Введите имя"></input>
+
+        <!--возраст-->
+        <div>
+            <label for="age">Ваш возраст</label> 
+            <div class="padding">
+                <select name="age" class="input" id="age">
+                    <option value="age1" > От 7 до 16</option>
+                    <option value="age2"> От 17 до 24</option>
+                    <option value="age3"> От 25 до 39</option>
+                    <option value="age4"> От 40 до 60</option>
+                </select>
+            </div>
+        </div> 
+        
+        <!--опыт-->
+        <div class="padding">
+          <p>Ваш опыт в IT</p>
+          <div class="radio">
+            <label><input type="radio" name="submit" value="new" />  Новичок</label>
+            <label><input type="radio" name="submit" value="mid" />  Опыт меньше двух лет</label>
+            <label><input type="radio" name="submit" value="old" />  С большим опытом</label>
+          </div>
+        </div>
+
+        <!--планы-->
+        <div class="padding">
+          <p>Какие курсы хоте ли бы пройти?</p>
+          <div class="radio">
+            <label><input type="checkbox" name="submit" value="1" />  Веб-разработка</label>
+            <label><input type="checkbox" name="submit" value="2" />  Python-разработка</label>
+            <label><input type="checkbox" name="submit" value="3" />  UX-дизайн</label>
+            <label><input type="checkbox" name="submit" value="4" />  UI-дизайн</label>
+          </div>
+        </div>
+        
+        <!--кнопка "Отправить"-->
+        <div class="padding">
+          <button class="button" type="submit">Поделиться данными</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
