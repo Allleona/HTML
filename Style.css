@@ -133,6 +133,51 @@ h4 {
     gap: 15px;  
 }
 
+.btn {
+  display: inline-block;
+  padding: 15px;
+  border-radius: 15px;
+	background-color: red;
+	color: black;
+
+	/* Настройки перехода */
+
+	/* Анимация будет применяться только к указанным свойствам */
+	transition-property: color, background-color;
+
+  /* Длительность анимации 0.3 секунды или 300 миллисекунд (300ms) */
+	transition-duration: 0.3s;
+
+	/* Плавное замедление и плавное ускорение анимации */
+	transition-timing-function: ease-in-out;
+}
+
+.btn:hover {
+  background-color: black;
+	color: red;
+}
+
+@keyframes colorAnimation {
+  0% {
+    background-color: red;
+  }
+  50% {
+    background-color: purple;
+  }
+  100% {
+    background-color: blue;
+  }
+}
+
+.element {
+	height: 80px;
+	width: 200px;
+	background-color: rgb(51, 245, 245);
+}
+.element {
+  transform: translate(50px, 50px);
+}
+
 /* по id <p id="idd" > Текст</p> */
 #idd {
   color: orangered;
